@@ -351,7 +351,7 @@ function insideButton(x,y,w,h) {
 function drawMenu() {
   fill(240,80,80); noStroke(); textAlign(CENTER,CENTER); textSize(42);
   text('ENDLESS ECLIPSE: ROGUE',W/2,125);
-  fill(255); textSize(16); text('Diego Gomez',W/2,175);
+  fill(255); textSize(16); text('Diego Gomez December 2026',W/2,175);
   if (state === 'menu') {
     menuButton('START',300,260,300,55);
     menuButton('HOW TO PLAY',300,335,300,55);
